@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Firma Adı | Plastik Üretim</title>
+  <meta name="description" content="Kaliteli plastik ürünler ve özel üretim çözümleri. Ürün kataloğumuzu inceleyin." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <div class="container">
+      <div class="logo">
+        <div class="logo-icon">⚙️</div>
+        <div>
+          <span class="logo-name">Firma Adı</span>
+          <span class="logo-sub">Plastik Üretim San. Tic.</span>
+        </div>
+      </div>
+      <nav class="nav">
+        <a href="#hakkimizda">Hakkımızda</a>
+        <a href="#urunler">Ürünler</a>
+        <a href="#katalog">E-Katalog</a>
+        <a href="#iletisim">İletişim</a>
+        <a href="tel:+905001234567" class="btn-primary">📞 Hemen Ara</a>
+      </nav>
+      <button class="burger" onclick="toggleMenu()" aria-label="Menü">&#9776;</button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#hakkimizda" onclick="toggleMenu()">Hakkımızda</a>
+      <a href="#urunler" onclick="toggleMenu()">Ürünler</a>
+      <a href="#katalog" onclick="toggleMenu()">E-Katalog</a>
+      <a href="#iletisim" onclick="toggleMenu()">İletişim</a>
+      <a href="tel:+905001234567" class="btn-primary">📞 Hemen Ara</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-badge">🏭 Güzeltepe, Eyüp — İstanbul</div>
+      <h1>Kaliteli Plastik<br /><span class="highlight">Üretim Çözümleri</span></h1>
+      <p class="hero-desc">
+        Endüstriyel ve bireysel ihtiyaçlara yönelik yüksek kaliteli plastik ürünler.
+        Özel sipariş ve toplu üretim için yanınızdayız.
+      </p>
+      <div class="hero-actions">
+        <a href="#katalog" class="btn-primary btn-lg">📄 E-Kataloğu İncele</a>
+        <a href="https://wa.me/905001234567" class="btn-secondary btn-lg" target="_blank">💬 Teklif Al</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <strong>10+ Yıl</strong>
+          <span>Deneyim</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <strong>500+</strong>
+          <span>Ürün Çeşidi</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <strong>1000+</strong>
+          <span>Müşteri</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <strong>Özel</strong>
+          <span>Üretim</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HAKKIMIZDA -->
+  <section class="about" id="hakkimizda">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-text">
+          <div class="section-tag">Hakkımızda</div>
+          <h2>Plastik Üretimde<br />Güvenilir Çözüm Ortağınız</h2>
+          <p>
+            10 yılı aşkın deneyimimizle endüstriyel plastik ürünler alanında faaliyet gösteriyoruz.
+            Modern üretim tesislerimiz ve uzman kadromuzla müşterilerimizin ihtiyaçlarına
+            en uygun çözümleri sunuyoruz.
+          </p>
+          <p>
+            Standart ürünlerimizin yanı sıra özel kalıp ve baskı gerektiren projelerde de
+            müşterilerimize uçtan uca hizmet veriyoruz.
+          </p>
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <span class="h-icon">✅</span>
+              <span>ISO 9001 Kalite Belgeli Üretim</span>
+            </div>
+            <div class="highlight-item">
+              <span class="h-icon">✅</span>
+              <span>Özel Kalıp ve Baskı İmkânı</span>
+            </div>
+            <div class="highlight-item">
+              <span class="h-icon">✅</span>
+              <span>Hızlı Teslimat ve Toplu Sipariş</span>
+            </div>
+            <div class="highlight-item">
+              <span class="h-icon">✅</span>
+              <span>Yerli ve Yabancı Hammadde Kullanımı</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-visual">
+          <div class="about-card">
+            <div class="about-card-icon">🏭</div>
+            <strong>Üretim Tesisi</strong>
+            <p>5.000 m² kapalı alan</p>
+          </div>
+          <div class="about-card">
+            <div class="about-card-icon">⚙️</div>
+            <strong>Makineler</strong>
+            <p>CNC & enjeksiyon hatları</p>
+          </div>
+          <div class="about-card">
+            <div class="about-card-icon">🚚</div>
+            <strong>Teslimat</strong>
+            <p>Türkiye geneli dağıtım</p>
+          </div>
+          <div class="about-card">
+            <div class="about-card-icon">🤝</div>
+            <strong>Özel Üretim</strong>
+            <p>Teknik çizimden üretime</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ÜRÜNLER -->
+  <section class="products" id="urunler">
+    <div class="container">
+      <div class="section-header">
+        <h2>Ürün Kategorileri</h2>
+        <p>Geniş ürün yelpazemizden ihtiyacınıza uygun çözümü bulun</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="filter-btn active" onclick="filterProducts('all', this)">Tümü</button>
+        <button class="filter-btn" onclick="filterProducts('ambalaj', this)">Ambalaj</button>
+        <button class="filter-btn" onclick="filterProducts('endustri', this)">Endüstriyel</button>
+        <button class="filter-btn" onclick="filterProducts('aksesuar', this)">Aksesuar</button>
+        <button class="filter-btn" onclick="filterProducts('ozel', this)">Özel Üretim</button>
+      </div>
+
+      <div class="products-grid" id="productsGrid">
+        <div class="product-card" data-cat="ambalaj">
+          <div class="product-icon">📦</div>
+          <h3>Plastik Kasalar</h3>
+          <p>Depolama ve taşıma amaçlı dayanıklı plastik kasalar. Farklı boyut seçenekleri.</p>
+          <span class="product-tag">Ambalaj</span>
+        </div>
+        <div class="product-card" data-cat="ambalaj">
+          <div class="product-icon">🧴</div>
+          <h3>Plastik Şişe & Kaplar</h3>
+          <p>Gıda ve kimya sektörüne özel sızdırmaz plastik şişe ve kap çözümleri.</p>
+          <span class="product-tag">Ambalaj</span>
+        </div>
+        <div class="product-card" data-cat="endustri">
+          <div class="product-icon">🔩</div>
+          <h3>Endüstriyel Parçalar</h3>
+          <p>Makine ve ekipmanlar için hassas toleranslı plastik endüstriyel parçalar.</p>
+          <span class="product-tag">Endüstriyel</span>
+        </div>
+        <div class="product-card" data-cat="endustri">
+          <div class="product-icon">🏗️</div>
+          <h3>İnşaat Malzemeleri</h3>
+          <p>PVC profil, boru, bağlantı elemanları ve inşaat sektörüne yönelik plastik ürünler.</p>
+          <span class="product-tag">Endüstriyel</span>
+        </div>
+        <div class="product-card" data-cat="aksesuar">
+          <div class="product-icon">🪝</div>
+          <h3>Plastik Askı & Bağlantı</h3>
+          <p>Kablo yönetimi, montaj ve bağlantı için çeşitli plastik aksesuar ürünleri.</p>
+          <span class="product-tag">Aksesuar</span>
+        </div>
+        <div class="product-card" data-cat="aksesuar">
+          <div class="product-icon">🛒</div>
+          <h3>Ev & Ofis Ürünleri</h3>
+          <p>Günlük kullanım için dayanıklı ve estetik plastik ev ve ofis ürünleri.</p>
+          <span class="product-tag">Aksesuar</span>
+        </div>
+        <div class="product-card" data-cat="ozel">
+          <div class="product-icon">🎨</div>
+          <h3>Özel Baskılı Ürünler</h3>
+          <p>Firmanızın logosu ve tasarımıyla özelleştirilmiş kurumsal plastik ürünler.</p>
+          <span class="product-tag">Özel Üretim</span>
+        </div>
+        <div class="product-card" data-cat="ozel">
+          <div class="product-icon">📐</div>
+          <h3>Prototip & Seri Üretim</h3>
+          <p>Teknik çiziminizden prototip üretimine, seri üretime kadar tam hizmet.</p>
+          <span class="product-tag">Özel Üretim</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- E-KATALOG -->
+  <section class="catalog" id="katalog">
+    <div class="container">
+      <div class="catalog-inner">
+        <div class="catalog-text">
+          <div class="section-tag light">E-Katalog</div>
+          <h2>Tüm Ürünlerimizi<br />Dijital Katalogda İnceleyin</h2>
+          <p>
+            Güncel ürün listemiz, teknik özellikler ve fiyat bilgileri için
+            dijital kataloğumuzu indirebilir ya da online görüntüleyebilirsiniz.
+          </p>
+          <div class="catalog-actions">
+            <a href="katalog.pdf" class="btn-white btn-lg" download>
+              ⬇️ PDF Kataloğu İndir
+            </a>
+            <a href="https://wa.me/905001234567?text=Merhaba, katalog hakkında bilgi almak istiyorum." class="btn-outline btn-lg" target="_blank">
+              💬 Teklif İste
+            </a>
+          </div>
+          <p class="catalog-note">📅 Katalog son güncelleme: Mart 2024</p>
+        </div>
+        <div class="catalog-preview">
+          <div class="catalog-mock">
+            <div class="mock-header">
+              <div class="mock-dot"></div>
+              <div class="mock-dot"></div>
+              <div class="mock-dot"></div>
+            </div>
+            <div class="mock-body">
+              <div class="mock-title">📄 Ürün Kataloğu 2024</div>
+              <div class="mock-lines">
+                <div class="mock-line w80"></div>
+                <div class="mock-line w60"></div>
+                <div class="mock-line w70"></div>
+              </div>
+              <div class="mock-grid">
+                <div class="mock-item">📦</div>
+                <div class="mock-item">🧴</div>
+                <div class="mock-item">🔩</div>
+                <div class="mock-item">🏗️</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEDEN BİZ -->
+  <section class="why-us" id="neden-biz">
+    <div class="container">
+      <div class="section-header">
+        <h2>Neden Bizi Tercih Etmelisiniz?</h2>
+        <p>Müşteri memnuniyeti ve kalite önceliğimizdir</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature">
+          <div class="feature-icon">🏆</div>
+          <h3>Kaliteli Hammadde</h3>
+          <p>Sertifikalı, gıda güvenli ve dayanıklı hammaddelerle üretim yapıyoruz.</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">⚡</div>
+          <h3>Hızlı Teslimat</h3>
+          <p>Stok ürünlerde aynı gün, özel üretimde söz verilen sürede teslimat.</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">💰</div>
+          <h3>Rekabetçi Fiyat</h3>
+          <p>Toplu siparişlerde özel fiyatlandırma. Şeffaf ve sabit fiyat politikası.</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">🎨</div>
+          <h3>Özel Tasarım</h3>
+          <p>Ölçüye göre kalıp ve baskı. Logolu ve markalı üretim imkânı.</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">🛡️</div>
+          <h3>Kalite Güvencesi</h3>
+          <p>Her parti üretim kalite kontrolden geçer. Hatalı üretimde tam değişim.</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">🤝</div>
+          <h3>Teknik Destek</h3>
+          <p>Proje aşamasından teslimata kadar uzman ekibimiz yanınızda.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- İLETİŞİM -->
+  <section class="contact" id="iletisim">
+    <div class="container">
+      <div class="section-header">
+        <h2>İletişim</h2>
+        <p>Teklif almak veya bilgi için bize ulaşın</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-item">
+            <div class="contact-icon">📞</div>
+            <div>
+              <strong>Telefon</strong>
+              <a href="tel:+905001234567">0500 123 45 67</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">💬</div>
+            <div>
+              <strong>WhatsApp</strong>
+              <a href="https://wa.me/905001234567" target="_blank">Mesaj Gönder</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">📧</div>
+            <div>
+              <strong>E-Posta</strong>
+              <a href="mailto:info@firmaadi.com">info@firmaadi.com</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">📍</div>
+            <div>
+              <strong>Adres</strong>
+              <span>Güzeltepe Mah., Eyüp, İstanbul</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">🕐</div>
+            <div>
+              <strong>Çalışma Saatleri</strong>
+              <span>Pazartesi – Cuma: 08:00 – 18:00</span>
+            </div>
+          </div>
+        </div>
+        <div class="contact-form">
+          <form onsubmit="handleForm(event)">
+            <div class="form-group">
+              <label for="name">Ad Soyad / Firma</label>
+              <input type="text" id="name" placeholder="Adınız veya firma adı" required />
+            </div>
+            <div class="form-group">
+              <label for="phone">Telefon</label>
+              <input type="tel" id="phone" placeholder="05XX XXX XX XX" required />
+            </div>
+            <div class="form-group">
+              <label for="subject">Konu</label>
+              <select id="subject">
+                <option value="">Seçiniz</option>
+                <option>Ürün Bilgisi</option>
+                <option>Toplu Sipariş / Fiyat Teklifi</option>
+                <option>Özel Üretim Talebi</option>
+                <option>Katalog Talebi</option>
+                <option>Diğer</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Mesajınız</label>
+              <textarea id="message" rows="3" placeholder="Talebinizi kısaca açıklayın..."></textarea>
+            </div>
+            <button type="submit" class="btn-primary btn-lg" style="width:100%;">Teklif İste</button>
+          </form>
+          <div id="formSuccess" style="display:none;" class="form-success">
+            ✅ Talebiniz alındı! En kısa sürede size dönüş yapacağız.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div>
+          <strong>Firma Adı Plastik Üretim</strong>
+          <p>Kaliteli plastik çözümler</p>
+        </div>
+        <div class="footer-links">
+          <a href="#hakkimizda">Hakkımızda</a>
+          <a href="#urunler">Ürünler</a>
+          <a href="#katalog">E-Katalog</a>
+          <a href="#iletisim">İletişim</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2024 Firma Adı Plastik Üretim San. Tic. Tüm hakları saklıdır.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
